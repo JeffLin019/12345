@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.streamlit/secrets.toml
+
+# Keep the public website separate from private knowledge-base sources.
+knowledge-base/
+
